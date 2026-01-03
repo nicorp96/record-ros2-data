@@ -1,0 +1,12 @@
+*build
+*log
+*install
+*.vscode
+*venv-lstm
+**__pycache__
+*venv-tf
+*logs
+*data
+*.idea
+.venv
+*.ckpt

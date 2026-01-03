@@ -1,0 +1,27 @@
+base_image:
+  shape: [84, 84]
+  type: rgb
+wrist_image:
+  shape: [84, 84]
+  type: rgb
+base_pose:
+  shape: [3]
+
+frame_base_arm: "arm_link_base"
+frame_tcp_arm: "arm_end_effector"
+frame_base_robot: "base_link"
+gripper_joint_name: "arm_joint_finger_1"
+
+subscribe_to_topics:
+  topic_1:
+    name: "/joint_states"
+    msg_type: "JointState"
+    key_name: "joints"
+  topic_2: 
+    name: "/cam1/image"
+    msg_type: "Image"
+    key_name: "base_image"
+  topic_3: 
+    name: "/cam2/image"
+    msg_type: "Image"
+    key_name: "wrist_image"

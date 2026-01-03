@@ -1,0 +1,25 @@
+base_image:
+  shape: [84, 84]
+  type: rgb
+wrist_image:
+  shape: [84, 84]
+  type: rgb
+
+frame_base_arm: "base_link"
+frame_tcp_arm: "tool0"
+
+gripper_joint_name: "robotiq_85_left_knuckle_joint"
+
+subscribe_to_topics:
+  topic_1:
+    name: "/joint_states"
+    msg_type: "JointState"
+    key_name: "joints"
+  topic_2: 
+    name: "/cam1/image"
+    msg_type: "Image"
+    key_name: "base_image"
+  topic_3: 
+    name: "/cam2/image"
+    msg_type: "Image"
+    key_name: "wrist_image"

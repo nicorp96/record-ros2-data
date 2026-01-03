@@ -1,0 +1,27 @@
+# This is a configuration file for the Robert Diffusion Policy.
+robot_name: "robert_sim"
+model_ckp_path: "src/ros-recorder/diffusion_policy_ros/checkpoints/epoch=0280-test_action_mse_error=0.000161.ckpt"
+timer_s: 0.4
+obs_queue_size: 0
+act_queue_size: 0
+obs_horizon: 2
+base_cmd_topic: "/diff_drive_base_controller/cmd_vel_unstamped"
+trajectory_controller_topic: "/arm_controller/follow_joint_trajectory"
+gripper_controller_name: "/gripper_controller/follow_joint_trajectory"
+arm: kinova_sim
+ref_frame: "arm_link_base"
+tool_name: "arm_end_effector"
+joints:
+  - arm_joint_1
+  - arm_joint_2
+  - arm_joint_3
+  - arm_joint_4
+  - arm_joint_5
+  - arm_joint_6
+delta_t: 0.5
+
+max_gripper_pos: 0.08
+min_gripper_pos: 0.0
+urdf_file: "/home/rodrigu/robert_sim_ws/src/rs/rs_description/urdf/scitos_g5.xacro"
+planning_group_arm: "arm"
+planning_group_gripper: "gripper"

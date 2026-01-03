@@ -1,0 +1,4 @@
+geometry_msgs/Point action_base_pos
+geometry_msgs/Point action_arm_pos
+geometry_msgs/Quaternion action_arm_ori
+float64 action_gripper_pos

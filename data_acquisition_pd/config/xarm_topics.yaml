@@ -1,0 +1,5 @@
+topics:
+  - "/joint_states"
+  - "/oak/rgb/image_raw"
+  - "/tcp/positions"
+  # - "/lidar/scan"

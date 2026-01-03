@@ -1,0 +1,21 @@
+robot: ur5
+joints:
+  - shoulder_pan_joint
+  - shoulder_lift_joint
+  - elbow_joint
+  - wrist_1_joint
+  - wrist_2_joint
+  - wrist_3_joint
+
+linear_vel_scale: 0.01
+angular_vel_scale: 0.01
+max_gripper_pos: 0.8
+min_gripper_pos: 0.0
+is_base: False
+tool_frame: tool0
+ref_frame: base_link
+arm_group_name: ur_manipulator
+gripper_group_name: ur_gripper
+gripper_joint_name: "robotiq_85_left_knuckle_joint"
+trajectory_controller_name: "joint_trajectory_controller"
+gripper_controller_name: "robotiq_gripper_controller"

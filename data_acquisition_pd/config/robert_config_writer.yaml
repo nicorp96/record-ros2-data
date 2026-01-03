@@ -1,0 +1,6 @@
+name: "robert"
+save_dir: "src/ros-recorder/data/robert_sim"
+episode_start_topic: "/start_episode"
+episode_stop_topic: "/stop_episode"
+topic_action: "/teleop_d/obs_action"
+with_base: True

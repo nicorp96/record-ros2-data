@@ -1,0 +1,13 @@
+robot: xarm
+joints:
+  - joint1
+  - joint2
+  - joint3
+  - joint4
+  - joint5
+  - joint6
+
+linear_vel_scale: 0.1
+angular_vel_scale: 0.3
+max_gripper_pos: 0.0
+min_gripper_pos: 0.3752

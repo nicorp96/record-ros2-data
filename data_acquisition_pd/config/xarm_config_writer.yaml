@@ -1,0 +1,21 @@
+name: "xarm"
+save_dir: "src/ros-recorder/data_acquisition_pd/data/xarm"
+episode_start_topic: "/start_episode"
+episode_stop_topic: "/stop_episode"
+timer_sec: 0.1
+base_frame: "link_base"
+tcp_frame: "xarm_gripper_base_link"
+topic_action: "/teleop_d/twist_action"
+subscribe_to_topics:
+  topic_1:
+    name: "/joint_states"
+    msg_type: "JointState"
+    key_name: "joints"
+  topic_2: 
+    name: "/oak/rgb/image_raw"
+    msg_type: "Image"
+    key_name: "wrist_image"
+  # topic_3: 
+  #   name: "/oak/stereo/image_raw"
+  #   msg_type: "Image"
+  #   key_name: "depth_image"

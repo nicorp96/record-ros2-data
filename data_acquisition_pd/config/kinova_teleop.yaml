@@ -1,0 +1,20 @@
+robot: kinova_sim
+joints:
+  - arm_joint_1
+  - arm_joint_2
+  - arm_joint_3
+  - arm_joint_4
+  - arm_joint_5
+  - arm_joint_6
+linear_vel_scale: 0.01
+angular_vel_scale: 0.01
+max_gripper_pos: 0.08
+min_gripper_pos: 0.0
+is_base: True
+ref_base_frame: odom
+base_frame: base_footprint
+tool_frame: arm_end_effector
+ref_frame: base_footprint
+arm_group_name: arm
+trajectory_controller_name: "arm_controller"
+gripper_controller_name: "gripper_controller"

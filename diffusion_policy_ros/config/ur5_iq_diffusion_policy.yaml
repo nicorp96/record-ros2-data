@@ -1,0 +1,27 @@
+# This is a configuration file for the Robert Diffusion Policy.
+robot_name: "ur5"
+model_ckp_path: "src/ros-recorder/diffusion_policy_ros/checkpoints/ur5/unet_adapt_bst_ep=0172-test_action_mse_error=0.003055.ckpt"
+timer_s: 2.0
+obs_queue_size: 0
+act_queue_size: 0
+obs_horizon: 2
+
+trajectory_controller_topic: "/joint_trajectory_controller/follow_joint_trajectory" 
+gripper_controller_name: "/robotiq_gripper_controller/gripper_cmd"
+arm: ur5
+ref_frame: "base_link"
+tool_name: "tool0"
+joints:
+  - shoulder_pan_joint
+  - shoulder_lift_joint
+  - elbow_joint
+  - wrist_1_joint
+  - wrist_2_joint
+  - wrist_3_joint
+delta_t: 0.1
+
+max_gripper_pos: 0.8
+min_gripper_pos: 0.0
+urdf_file: "/home/nicolasrodriguez/research-dual-robot/src/ros-recorder/robot_descriptions/urdf/ur5_iq.urdf.xacro"
+planning_group_arm: "ur_manipulator"
+planning_group_gripper: "ur_gripper"

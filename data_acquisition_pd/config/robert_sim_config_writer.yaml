@@ -1,0 +1,11 @@
+name: "robert_sim"
+save_dir: "src/ros-recorder/data_acquisition_pd/data/robert_sim"
+episode_start_topic: "/start_episode"
+episode_stop_topic: "/stop_episode"
+timer_sec: 0.1
+base_frame: "arm_link_base"
+tcp_frame: "arm_end_effector"
+topic_action: "/teleop_d/twist_action"
+topic_action_gripper: "/teleop_d/gripper_action"
+topic_action_base: "/diff_drive_base_controller/cmd_vel_unstamped"
+with_base: False

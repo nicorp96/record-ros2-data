@@ -1,0 +1,2 @@
+[console_scripts]
+main_run = diffusion_policy_ros.main_run:main

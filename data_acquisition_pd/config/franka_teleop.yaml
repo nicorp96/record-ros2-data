@@ -1,0 +1,13 @@
+robot: franka
+joints:
+  - fer_joint1
+  - fer_joint2
+  - fer_joint3
+  - fer_joint4
+  - fer_joint5
+  - fer_joint6
+  - fer_joint7
+linear_vel_scale: 0.1
+angular_vel_scale: 0.3
+max_gripper_pos: 0.08
+min_gripper_pos: 0.000
